@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: envdoctor
+Version: 0.1.0
+Summary: Detect configuration drift between .env and .env.example
+License-Expression: MIT
+Requires-Python: >=3.9
+License-File: LICENSE
+Dynamic: license-file

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "envdoctor"
+version = "0.1.0"
+description = "Detect configuration drift between .env and .env.example"
+license = "MIT"
+requires-python = ">=3.9"
+
+[project.scripts]
+envdoctor = "envdoctor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
